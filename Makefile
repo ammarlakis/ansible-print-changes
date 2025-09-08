@@ -2,9 +2,9 @@
 # Author: Ammar Lakis <ammar.lakis@gmail.com>
 
 # Variables
-COLLECTION_NAME = community-print_changes
+COLLECTION_NAME = ammarlakis-print_changes
 BUILD_DIR = build
-NAMESPACE = community
+NAMESPACE = ammarlakis
 NAME = print_changes
 VERSION = $(shell grep '^version:' galaxy.yml | cut -d' ' -f2)
 TARBALL = $(BUILD_DIR)/$(COLLECTION_NAME)-$(VERSION).tar.gz

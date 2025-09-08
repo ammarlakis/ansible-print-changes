@@ -16,7 +16,7 @@ This collection provides callback plugins that enhance Ansible's default output 
 ### From Ansible Galaxy
 
 ```bash
-ansible-galaxy collection install community.print_changes
+ansible-galaxy collection install ammarlakis.print_changes
 ```
 
 ### From Source
@@ -25,7 +25,7 @@ ansible-galaxy collection install community.print_changes
 git clone https://github.com/yourusername/ansible-print-changes.git
 cd ansible-print-changes
 ansible-galaxy collection build
-ansible-galaxy collection install community-print_changes-*.tar.gz
+ansible-galaxy collection install ammarlakis-print_changes-*.tar.gz
 ```
 
 ## Plugins Included
@@ -60,13 +60,13 @@ Enable the callback plugin in your `ansible.cfg`:
 
 ```ini
 [defaults]
-stdout_callback = community.print_changes.print_changes
+stdout_callback = ammarlakis.print_changes.print_changes
 ```
 
 Or use it for a specific playbook run:
 
 ```bash
-ANSIBLE_STDOUT_CALLBACK=community.print_changes.print_changes ansible-playbook playbook.yml
+ANSIBLE_STDOUT_CALLBACK=ammarlakis.print_changes.print_changes ansible-playbook playbook.yml
 ```
 
 ### Configuration Examples
@@ -75,7 +75,7 @@ ANSIBLE_STDOUT_CALLBACK=community.print_changes.print_changes ansible-playbook p
 
 ```ini
 [defaults]
-stdout_callback = community.print_changes.print_changes
+stdout_callback = ammarlakis.print_changes.print_changes
 show_skipped = True
 show_ok = False
 show_changed = True
@@ -85,7 +85,7 @@ show_failed = True
 #### Environment Variables
 
 ```bash
-export ANSIBLE_STDOUT_CALLBACK=community.print_changes.print_changes
+export ANSIBLE_STDOUT_CALLBACK=ammarlakis.print_changes.print_changes
 export ANSIBLE_SHOW_SKIPPED=true
 export ANSIBLE_SHOW_OK=false
 ansible-playbook playbook.yml

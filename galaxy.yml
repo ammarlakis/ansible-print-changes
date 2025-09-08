@@ -1,4 +1,4 @@
-namespace: community
+namespace: ammarlakis
 name: print_changes
 version: 1.0.0
 readme: README.md
@@ -24,4 +24,10 @@ build_ignore:
   - '.git'
   - '.gitignore'
   - '.DS_Store'
-  - 'tests/output'
+  - 'tests'
+  - '.vscode'
+  - 'build'
+  - 'CHANGELOG.md'
+  - 'Makefile'
+  - 'README.md'
+  - 'galaxy.yml'
