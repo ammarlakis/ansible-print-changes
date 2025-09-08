@@ -1,0 +1,17 @@
+*.pyc
+*.pyo
+*.retry
+.DS_Store
+.git/
+.pytest_cache/
+__pycache__/
+*.egg-info/
+build/
+dist/
+*.tar.gz
+tests/output/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

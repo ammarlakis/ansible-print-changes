@@ -1,0 +1,27 @@
+namespace: community
+name: print_changes
+version: 1.0.0
+readme: README.md
+authors:
+  - Ammar Lakis <ammar.lakis@gmail.com>
+description: An Ansible collection containing callback plugins for printing changes at the end of excution
+license:
+  - GPL-2.0-or-later
+license_file: ''
+tags:
+  - callback
+  - logging
+  - changes
+  - monitoring
+dependencies: {}
+repository: https://github.com/ammarlakis/ansible-print-changes
+documentation: https://github.com/ammarlakis/ansible-print-changes
+homepage: https://github.com/ammarlakis/ansible-print-changes
+issues: https://github.com/ammarlakis/ansible-print-changes/issues
+build_ignore:
+  - '*.pyc'
+  - '*.retry'
+  - '.git'
+  - '.gitignore'
+  - '.DS_Store'
+  - 'tests/output'

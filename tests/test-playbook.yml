@@ -1,0 +1,42 @@
+---
+- name: Test playbook for print_changes callback plugin
+  hosts: localhost
+  connection: local
+  gather_facts: yes
+  
+  tasks:
+    - name: Create a test directory
+      file:
+        path: /tmp/ansible-test-dir
+        state: directory
+        mode: '0755'
+      register: create_dir_result
+      
+    - name: Create a test file
+      copy:
+        content: "This is a test file created by Ansible\nTimestamp: {{ ansible_date_time.iso8601 }}"
+        dest: /tmp/ansible-test-dir/test-file.txt
+        mode: '0644'
+      register: create_file_result
+      
+    - name: Update the test file
+      lineinfile:
+        path: /tmp/ansible-test-dir/test-file.txt
+        line: "Updated line added by lineinfile module"
+        state: present
+      register: update_file_result
+      
+    - name: Task that will be skipped
+      debug:
+        msg: "This task will be skipped"
+      when: false
+      
+    - name: Task that will succeed without changes
+      debug:
+        msg: "This task completes successfully without making changes"
+        
+    - name: Clean up test directory
+      file:
+        path: /tmp/ansible-test-dir
+        state: absent
+      register: cleanup_result
